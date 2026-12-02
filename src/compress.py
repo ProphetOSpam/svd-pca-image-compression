@@ -4,6 +4,7 @@ def rank_k_approx(A, k):
     """Return the rank-k SVD approximation of A."""
     U, s, Vt = np.linalg.svd(A, full_matrices=False)
     return U[:, :k] @ np.diag(s[:k]) @ Vt[:k, :]
+<<<<<<< HEAD
 def predicted_error(s, k):
   """Relative rank-k error computed from the singular values."""
   return np.sqrt(np.sum(s[k:]**2) / np.sum(s**2))
@@ -17,3 +18,5 @@ def storage(m, n, k):
 def compression_ratio(m, n, k):
   """Original number of values divided by compressed number of values."""
   return (m * n) / storage(m, n, k)
+=======
+>>>>>>> origin/main
