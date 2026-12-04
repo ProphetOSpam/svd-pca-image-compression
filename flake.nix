@@ -16,7 +16,10 @@
                 (req: pp.${req})
                 (builtins.filter
                   (req: req != "")
-                  (lib.splitString "\n" reqsTxt)));
+                  (lib.splitString "\n" reqsTxt))) ++ (with pp; [
+                    ipykernel      # Required for Jupyter kernels
+                    jupyterlab     # The Jupyter interface
+                  ]);
         in [
           (pkgs.python3.withPackages getReqs)
         ];
