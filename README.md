@@ -33,5 +33,8 @@ Runtime -> Run all. Our functions are in `src/compress.py`.
 - Test images: scikit-image (`skimage.data`), BSD license.
 - `data/my_photo.png`: taken by us.
 - C. Eckart and G. Young (1936), The approximation of one matrix by another of lower rank, Psychometrika 1, 211-218.
+
+## AI Use
+AI was only used to investigate theorems like the Eckhart Young.
 ## About
 Willem Nordhus, Mason Taylor, MATH 344L, University of South Carolina, Fall 2026.
